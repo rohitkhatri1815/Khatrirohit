@@ -15,7 +15,7 @@
 
 - 💬 Ask me about **Full Stack Dev**
 
-- 📫 How to reach me **rohit.khatri1815@gmail.com**
+- 📫 How to reach me **xettriprince2016@gmail.com**
 
 - ⚡ Fun fact **I am a Content Creator**
 
