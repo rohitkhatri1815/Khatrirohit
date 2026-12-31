@@ -23,4 +23,4 @@ Role       : Frontend / Full Stack Developer
 Interest   : Web Development & Content Creation
 Currently  : Building and improving web projects
 Motto      : Learn. Build. Innovate. Repeat.
-![](IMG-20261231-WA0008.webp)
+![](<img src="./IMG-20261231-WA0008.webp" alt="Rohit Khatri" width="180" />)
